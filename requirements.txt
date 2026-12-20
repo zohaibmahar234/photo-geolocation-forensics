@@ -1,0 +1,7 @@
+torch>=2.1
+numpy
+pandas
+scikit-learn
+# needed only for extract_features.py (real CLIP encoding), not for demo.py
+open_clip_torch
+pillow
